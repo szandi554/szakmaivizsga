@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Moments – Séf Bérlés</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="left-group">
+        <div class="logo">Gourmet Moments</div>
+        <a class="menu-item" href="#">Séf Bérlés</a>
+    </div>
+
+    <button class="hamburger" id="hamburgerBtn">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li>
+            <form class="search-form">
+                <input type="text" placeholder="Keresés...">
+            </form>
+        </li>
+    </ul>
+</nav>
+
+
+
+<header class="hero">
+    <div class="hero-text">
+        <h1>A Legjobb Privát séfek szállítják házhoz az éttermi élményt.</h1>
+        <p>„A séf most házhoz megy! Mind ismerjük a nagy ünnepi összejöveteleket, vagy épp üzleti ebédek körül kialakult őrületet...”</p>
+    </div>
+    <img src="voucher.jpg" alt="Voucher">
+</header>
+
+
+<section class="section">
+    <img src="grazing.jpg" alt="Grazing Table">
+    <div class="text">
+        <h2>Rólunk</h2>
+        <p>„A Gourmet Moments elhozza Önnek az éttermi élményt az otthona kényelmébe...”</p>
+    </div>
+</section>
+
+
+
+<section class="section reverse">
+    <div class="text">
+        <h2>Séfek</h2>
+        <p>„Séfjeink nemcsak kiváló szakemberek, hanem igazi művészek is a konyhában...”</p>
+    </div>
+    <img src="catering.jpg" alt="Catering">
+</section>
+
+<script>
+    const btn = document.getElementById('hamburgerBtn');
+    const nav = document.getElementById('navLinks');
+
+    btn.addEventListener('click', () => {
+        nav.classList.toggle('active');
+    });
+</script>
+
+</body>
